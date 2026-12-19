@@ -75,7 +75,7 @@ mkfs.fat -F 32 /dev/efi_system_partition
 
 ## Mount the filesystems
 
-Mount the root volume to `/mnt`. Then mount the efi swap partition to `/mnt/boot`.
+Mount the root volume to `/mnt`. Then mount the efi partition to `/mnt/boot`.
 
 ```
 mount /dev/root_partition /mnt
@@ -159,15 +159,6 @@ hwclock --systohc
 
 ---
 
-## Installing Additional Packages
+Read `arch_setup.md` for information to how to setup everything you'll need after a fresh install.
 
-These are the packages I've installed after installing arch linux.
-
-+ `iwd`: For connecting to wireless networks
-+ `man-db`: Package with the `man` command.
-+ `imv`: Image viewer for X11 and Wayland, aimed at users of tiling window managers.
-+ `wl-clipboard`: Copy paste type shii. Keystash needs this.
-+ `brightnessctl`: For adjusting the brightness. Sway uses this in its config files.
-+ `swaybg`: Used by the `output` sway command to set the background.
-+ Self-explanatory ones: `git`, `firefox`, `tmux`, `which`, `sway`, `alacritty`, `ssh`, `wofi`, `nvim`, `waybar`, `sudo`
-+ **Python**: `python-virtualenv`, `python-pip`
+---
